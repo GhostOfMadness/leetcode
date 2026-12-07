@@ -1,9 +1,9 @@
 # Leetcode
 Solved problems from the LeetCode.
 
-At 25<sup>th</sup> October 2026:
-- **Easy**: 102
-- **Medium**: 201
-- **Hard**: 35
+At 7<sup>th</sup> December 2026:
+- **Easy**: 106 (29.78%)
+- **Medium**: 214 (60.11%)
+- **Hard**: 36 (10.11%)
 
-**Total**: 338
+**Total**: 356
